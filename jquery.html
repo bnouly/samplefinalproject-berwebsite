@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>jquery Demo</title>
+    <link rel="shortcut icon" href="../../../assets/ber_logo_32.32.ico" type="image/x.icon">
+    <link href="vender/jquery-ui.min.css" rel="stylesheet">
+     <link href="jquery.css" rel="stylesheet">
+</head>
+<body>
+    <a href="index.html">back</a>
+    <div>
+        <section>
+            <h1>JQuery Final Pro.</h1>
+            <div class="ber_accordian"  id="accordion">
+                <h3>First Header</h3>
+                <div>First content panel</div>
+                <h3>Second Header</h3>
+                <div>Second content panel</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="vender/jquery-3.7.1.js"></script>
+    <script src="vender/jquery-ui.min.js"></script>
+
+    <script>
+        $(".ber_accordian").accordion({
+            active: 2
+        });
+    </script>
+</body>
+</html>
